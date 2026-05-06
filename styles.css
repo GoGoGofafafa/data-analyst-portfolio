@@ -392,9 +392,68 @@ body {
   background: #eff6ff;
 }
 
+/* Hero birth */
+.hero-birth {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-bottom: 28px;
+}
+
 /* ===== Education ===== */
 .education {
   background: var(--color-bg-alt);
+}
+
+.edu-school {
+  color: var(--color-accent);
+  font-weight: 500;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+/* ===== Volunteer ===== */
+.volunteer-card {
+  max-width: 650px;
+  margin: 0 auto;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.volunteer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.volunteer-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.volunteer-date {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.volunteer-org {
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+/* ===== Interests ===== */
+.interests-tags {
+  justify-content: center;
+}
+
+.interest-tag {
+  font-size: 1rem;
+  padding: 10px 20px;
 }
 
 .edu-list {
