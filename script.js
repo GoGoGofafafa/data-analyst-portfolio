@@ -10,14 +10,14 @@ const i18n = {
 
     // Hero
     'hero.title': '数据分析师',
-    'hero.tagline': '将复杂数据转化为可执行的洞察',
-    'hero.birth': '1992年出生于中国湖南 &mdash; 现居德国威斯巴登',
+    'hero.birth': '1992年出生于中国湖南',
+    'hero.location': '现居德国威斯巴登',
     'hero.cta': '联系我',
 
     // About
     'about.title': '关于我',
     'about.p1': '拥有 6 年以上数据分析经验，专注于商业智能、数据集成与分析，服务过汽车、金融、医疗和消费品等多个行业。目前居住在德国威斯巴登。',
-    'about.p2': '擅长构建端到端数据管道、设计仪表盘，并与跨职能团队合作，将复杂的业务问题转化为可量化的 KPI。热衷于数据质量、可扩展分析和数据驱动决策。',
+    'about.p2': '擅长构建端到端数据管道、设计仪表盘，与跨职能团队合作，将复杂业务问题转化为可量化的 KPI。热衷于数据质量、可扩展分析以及数据驱动决策。',
 
     // Experience
     'experience.title': '工作经历',
@@ -60,6 +60,14 @@ const i18n = {
     'exp.5.d2': '编制年度材料间接成本和人员预算，积极识别成本节约机会，并生成全面的成本分析报告。',
     'exp.5.d3': '成功完成各类行政任务，包括大量会议安排、紧急事务优先级处理和升级管理。',
 
+    // Company names
+    'exp.0.company': 'Brita (威斯巴登)',
+    'exp.1.company': 'Miles & More (法兰克福)',
+    'exp.2.company': '德意志交易所 (法兰克福)',
+    'exp.3.company': '费森尤斯医疗 (法兰克福)',
+    'exp.4.company': '大众汽车自动变速器天津有限公司',
+    'exp.5.company': '大众汽车自动变速器天津有限公司',
+
     // Skills
     'skills.title': '技能',
     'skills.data.title': '数据处理',
@@ -74,7 +82,17 @@ const i18n = {
     // Business Knowledge & Industry
     'business.title': '业务知识与行业经验',
     'business.domains.title': '业务领域',
+    'business.domains.0': '供应链分析',
+    'business.domains.1': '生产与精益',
+    'business.domains.2': '财务报告',
+    'business.domains.3': '数字分析',
+    'business.domains.4': '数据治理',
     'business.industries.title': '行业经验',
+    'business.industries.0': '🏭 汽车',
+    'business.industries.1': '💧 消费品',
+    'business.industries.2': '🏥 医疗',
+    'business.industries.3': '📈 金融服务',
+    'business.industries.4': '✈️ 会员与旅行',
 
     // Education
     'education.title': '教育背景',

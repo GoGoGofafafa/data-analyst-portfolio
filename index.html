@@ -14,7 +14,7 @@
       <a href="#hero" class="nav-logo">Li Ya</a>
       <div class="nav-right">
         <ul class="nav-links" id="navLinks">
-          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#hero" data-i18n="nav.about">About</a></li>
           <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
           <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
           <li><a href="#education" data-i18n="nav.education">Education</a></li>
@@ -34,26 +34,26 @@
     </div>
   </nav>
 
-  <!-- Hero -->
-  <section class="hero" id="hero">
+  <!-- Hero + About -->
+  <section class="hero-about section" id="hero">
     <div class="container">
-      <h1 class="hero-name">Li Ya</h1>
-      <p class="hero-title" data-i18n="hero.title">Data Analyst</p>
-      <p class="hero-tagline" data-i18n="hero.tagline">Turning complex data into actionable insights</p>
-      <p class="hero-birth" data-i18n="hero.birth">Born 1992 in Hunan, China &mdash; Based in Wiesbaden, Germany</p>
-      <a href="#contact" class="btn btn-primary" data-i18n="hero.cta">Get in Touch</a>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section class="about section" id="about">
-    <div class="container">
-      <h2 class="section-title" data-i18n="about.title">About Me</h2>
-      <div class="about-content">
-        <div class="about-avatar">
-          <img src="profile.jpg" alt="Li Ya" class="profile-photo">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="hero-photo">
+            <img src="profile.jpg" alt="Li Ya" class="profile-photo">
+            <span class="status-dot" title="Open to opportunities"></span>
+          </div>
+          <h1 class="hero-name">Li Ya</h1>
+          <p class="hero-title" data-i18n="hero.title">Data Analyst</p>
+          <div class="hero-meta">
+            <span class="hero-meta-item" data-i18n="hero.birth">Born 1992, Hunan, China</span>
+            <span class="meta-sep">|</span>
+            <span class="hero-meta-item" data-i18n="hero.location">Wiesbaden, Germany</span>
+          </div>
+          <a href="#contact" class="btn btn-primary" data-i18n="hero.cta">Get in Touch</a>
         </div>
-        <div class="about-text">
+        <div class="hero-right">
+          <h2 data-i18n="about.title">About Me</h2>
           <p data-i18n="about.p1">Data Analyst with 6+ years of experience in business intelligence, data integration, and analytics across automotive, finance, healthcare, and consumer goods industries. Currently based in Wiesbaden, Germany.</p>
           <p data-i18n="about.p2">Skilled in building end-to-end data pipelines, designing dashboards, and partnering with cross-functional teams to translate business questions into measurable KPIs. Passionate about data quality, scalable analytics, and driving decisions with data.</p>
         </div>
@@ -74,7 +74,7 @@
               <h3 data-i18n="exp.0.role">Data Analytics & Integration Specialist</h3>
               <span class="timeline-date" data-i18n="exp.0.date">09/2023 - Present</span>
             </div>
-            <p class="timeline-company">Brita (Wiesbaden)</p>
+            <p class="timeline-company" data-i18n="exp.0.company">Brita (Wiesbaden)</p>
             <ul class="timeline-list">
               <li data-i18n="exp.0.d1">Designed and implemented end-to-end ELT pipelines with SSIS, integrating SAP ERP and operational data into structured, analytics-ready databases for supply planning, performance tracking, and management reporting.</li>
               <li data-i18n="exp.0.d2">Partnered with cross-functional teams to translate ambiguous business questions into standardized data logic and measurable KPIs, documenting data models and transformation rules for reuse and transparency.</li>
@@ -91,7 +91,7 @@
               <h3 data-i18n="exp.1.role">Intern Business Intelligence & Digital Analytics</h3>
               <span class="timeline-date" data-i18n="exp.1.date">04/2023 - 08/2023</span>
             </div>
-            <p class="timeline-company">Miles & More (Frankfurt)</p>
+            <p class="timeline-company" data-i18n="exp.1.company">Miles & More (Frankfurt)</p>
             <ul class="timeline-list">
               <li data-i18n="exp.1.d1">Maintained and expanded cross-channel tracking of all digital loyalty platforms and monitored real-time impressions and engagement across touchpoints.</li>
               <li data-i18n="exp.1.d2">Identified customer behaviour patterns and provided data-driven recommendations to improve engagement across digital loyalty platforms.</li>
@@ -107,7 +107,7 @@
               <h3 data-i18n="exp.2.role">Intern Business Analysis Exchange Listing</h3>
               <span class="timeline-date" data-i18n="exp.2.date">07/2022 - 01/2023</span>
             </div>
-            <p class="timeline-company">Deutsche Börse (Frankfurt)</p>
+            <p class="timeline-company" data-i18n="exp.2.company">Deutsche Börse (Frankfurt)</p>
             <ul class="timeline-list">
               <li data-i18n="exp.2.d1">Proactively worked on securities listing digitalization projects in sprint planning, decomposing epics and communicating backlog priorities.</li>
               <li data-i18n="exp.2.d2">Translated complex business and regulatory rules for securities listings into structured functional requirements within an agile delivery setup.</li>
@@ -123,7 +123,7 @@
               <h3 data-i18n="exp.3.role">Working Student Business Intelligence</h3>
               <span class="timeline-date" data-i18n="exp.3.date">01/2022 - 06/2022</span>
             </div>
-            <p class="timeline-company">Fresenius Medical Care (Frankfurt)</p>
+            <p class="timeline-company" data-i18n="exp.3.company">Fresenius Medical Care (Frankfurt)</p>
             <ul class="timeline-list">
               <li data-i18n="exp.3.d1">Standardized and enhanced financial reporting in SAP Analytics Cloud (SAC), aligning with IBCS guidelines, and contributed to internal BI knowledge sharing through documentation and blog posts for the corporate BI community.</li>
               <li data-i18n="exp.3.d2">Contributed to the design and implementation of authorization concepts for SAC planning environments, ensuring secure and governed access to financial data.</li>
@@ -139,7 +139,7 @@
               <h3 data-i18n="exp.4.role">Lean Production & Digitalization Engineer</h3>
               <span class="timeline-date" data-i18n="exp.4.date">04/2018 - 06/2021</span>
             </div>
-            <p class="timeline-company">Volkswagen Component (Tianjin)</p>
+            <p class="timeline-company" data-i18n="exp.4.company">Volkswagen Component (Tianjin)</p>
             <ul class="timeline-list">
               <li data-i18n="exp.4.d1">Steered value stream project, created value stream mapping, and developed lead time dashboard with Power BI for lead time monitoring of in-house production and logistics.</li>
               <li data-i18n="exp.4.d2">Analyzed production process and inventory data, identified process improvement opportunities, and successfully reduced in-house lead time by 20% and reduced working capital.</li>
@@ -156,7 +156,7 @@
               <h3 data-i18n="exp.5.role">Assistant to Production Director</h3>
               <span class="timeline-date" data-i18n="exp.5.date">09/2016 - 03/2018</span>
             </div>
-            <p class="timeline-company">Volkswagen Component (Tianjin)</p>
+            <p class="timeline-company" data-i18n="exp.5.company">Volkswagen Component (Tianjin)</p>
             <ul class="timeline-list">
               <li data-i18n="exp.5.d1">Served as the director's liaison to the management team, collaborating with stakeholders to organize strategy workshops and Group Technical Seminars.</li>
               <li data-i18n="exp.5.d2">Budgeted yearly material overhead cost and headcount, actively identified cost-saving opportunities, and generated comprehensive cost analysis reports.</li>
@@ -230,22 +230,22 @@
       <div class="skills-group">
         <h3 class="skills-category" data-i18n="business.domains.title">Business Domains</h3>
         <div class="skills-tags">
-          <span class="skill-tag">Supply Chain Analytics</span>
-          <span class="skill-tag">Production & Lean</span>
-          <span class="skill-tag">Financial Reporting</span>
-          <span class="skill-tag">Digital Analytics</span>
-          <span class="skill-tag">Data Governance</span>
+          <span class="skill-tag" data-i18n="business.domains.0">Supply Chain Analytics</span>
+          <span class="skill-tag" data-i18n="business.domains.1">Production & Lean</span>
+          <span class="skill-tag" data-i18n="business.domains.2">Financial Reporting</span>
+          <span class="skill-tag" data-i18n="business.domains.3">Digital Analytics</span>
+          <span class="skill-tag" data-i18n="business.domains.4">Data Governance</span>
         </div>
       </div>
 
       <div class="skills-group">
         <h3 class="skills-category" data-i18n="business.industries.title">Industry Experience</h3>
         <div class="skills-tags">
-          <span class="skill-tag">🏭 Automotive</span>
-          <span class="skill-tag">💧 Consumer Goods</span>
-          <span class="skill-tag">🏥 Healthcare</span>
-          <span class="skill-tag">📈 Financial Services</span>
-          <span class="skill-tag">✈️ Loyalty & Travel</span>
+          <span class="skill-tag" data-i18n="business.industries.0">🏭 Automotive</span>
+          <span class="skill-tag" data-i18n="business.industries.1">💧 Consumer Goods</span>
+          <span class="skill-tag" data-i18n="business.industries.2">🏥 Healthcare</span>
+          <span class="skill-tag" data-i18n="business.industries.3">📈 Financial Services</span>
+          <span class="skill-tag" data-i18n="business.industries.4">✈️ Loyalty & Travel</span>
         </div>
       </div>
     </div>
@@ -314,7 +314,7 @@
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
           ya.li-de@outlook.com
         </a>
-        <a href="#" class="contact-link" id="linkedinLink">
+        <a href="https://www.linkedin.com/in/ya-li-093ab6208/" class="contact-link" id="linkedinLink">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
           LinkedIn
         </a>
