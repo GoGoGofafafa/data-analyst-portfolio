@@ -1,0 +1,5 @@
+# 个人隐私文件 - 不部署
+source/
+
+# Claude Code 配置
+.claude/

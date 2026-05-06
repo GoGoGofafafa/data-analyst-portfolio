@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Li Ya - Data Analyst</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo">Li Ya</a>
+      <div class="nav-right">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lang-option active" data-lang="en">EN</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-option" data-lang="zh">中文</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <h1 class="hero-name" data-i18n="hero.name">Li Ya</h1>
+      <p class="hero-title" data-i18n="hero.title">Data Analyst</p>
+      <p class="hero-tagline" data-i18n="hero.tagline">Turning complex data into actionable insights</p>
+      <a href="#contact" class="btn btn-primary" data-i18n="hero.cta">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <h2 class="section-title" data-i18n="about.title">About Me</h2>
+      <div class="about-content">
+        <div class="about-avatar">
+          <img src="profile.jpg" alt="Li Ya" class="profile-photo">
+        </div>
+        <div class="about-text">
+          <p data-i18n="about.p1">Data Analyst with 6+ years of experience in business intelligence, data integration, and analytics across automotive, finance, and healthcare industries. Currently based in Wiesbaden, Germany.</p>
+          <p data-i18n="about.p2">Skilled in building end-to-end data pipelines, designing dashboards, and partnering with cross-functional teams to translate business questions into measurable KPIs. Passionate about data quality, scalable analytics, and driving decisions with data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <h2 class="section-title" data-i18n="experience.title">Work Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 data-i18n="exp.0.role">Data Analytics & Integration Specialist</h3>
+              <span class="timeline-date" data-i18n="exp.0.date">09/2023 - Present</span>
+            </div>
+            <p class="timeline-company" data-i18n="exp.0.company">Consumer Goods Industry</p>
+            <ul class="timeline-list">
+              <li data-i18n="exp.0.d1">Designed and implemented end-to-end ELT pipelines with SSIS, integrating SAP ERP and operational data into structured, analytics-ready databases for supply planning, performance tracking, and management reporting.</li>
+              <li data-i18n="exp.0.d2">Partnered with cross-functional teams to translate ambiguous business questions into standardized data logic and measurable KPIs, documenting data models and transformation rules for reuse and transparency.</li>
+              <li data-i18n="exp.0.d3">Investigated data quality issues through root-cause analysis, ensuring data reliability and scalability by optimizing performance and implementing validation controls during global rollouts.</li>
+              <li data-i18n="exp.0.d4">Delivered Power BI dashboards and scorecards enabling business users to evaluate performance and compare planning scenarios.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 data-i18n="exp.1.role">Intern Business Intelligence & Digital Analytics</h3>
+              <span class="timeline-date" data-i18n="exp.1.date">04/2023 - 08/2023</span>
+            </div>
+            <p class="timeline-company">Miles & More (Frankfurt)</p>
+            <ul class="timeline-list">
+              <li data-i18n="exp.1.d1">Maintained and expanded cross-channel tracking of all digital loyalty platforms and monitored real-time impressions and engagement across touchpoints.</li>
+              <li data-i18n="exp.1.d2">Identified customer behaviour patterns and provided data-driven recommendations to improve engagement across digital loyalty platforms.</li>
+              <li data-i18n="exp.1.d3">Collaborated with business departments to specify dashboard requirements and identify suitable KPIs as well as the conception of reports.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 data-i18n="exp.2.role">Intern Business Analysis Exchange Listing</h3>
+              <span class="timeline-date" data-i18n="exp.2.date">07/2022 - 01/2023</span>
+            </div>
+            <p class="timeline-company">Deutsche Börse (Frankfurt)</p>
+            <ul class="timeline-list">
+              <li data-i18n="exp.2.d1">Proactively worked on securities listing digitalization projects in sprint planning, decomposing epics and communicating backlog priorities.</li>
+              <li data-i18n="exp.2.d2">Translated complex business and regulatory rules for securities listings into structured functional requirements within an agile delivery setup.</li>
+              <li data-i18n="exp.2.d3">Mapped end-to-end workflow and issuers' user journey of listing financial instruments across different technical infrastructure. Created test cases for system modules and performed acceptance tests to ensure functionality, regulatory compliance and user experience before release.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 data-i18n="exp.3.role">Working Student Business Intelligence</h3>
+              <span class="timeline-date" data-i18n="exp.3.date">01/2022 - 06/2022</span>
+            </div>
+            <p class="timeline-company">Fresenius Medical Care (Frankfurt)</p>
+            <ul class="timeline-list">
+              <li data-i18n="exp.3.d1">Standardized and modified financial reports for various business areas in SAP Analytics Cloud in line with business requirements and BI style guide (IBCS).</li>
+              <li data-i18n="exp.3.d2">Developed authorization concept of SAC workspace for the financial planning process.</li>
+              <li data-i18n="exp.3.d3">Contributed to Enterprise BI Community knowledge sharing through documentation and community blog posts.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3 data-i18n="exp.4.role">Lean Production & Digitalization Engineer</h3>
+              <span class="timeline-date" data-i18n="exp.4.date">04/2018 - 06/2021</span>
+            </div>
+            <p class="timeline-company">Volkswagen Component (Tianjin)</p>
+            <ul class="timeline-list">
+              <li data-i18n="exp.4.d1">Steered value stream project, created value stream mapping, and developed lead time dashboard with Power BI for lead time monitoring of in-house production and logistics.</li>
+              <li data-i18n="exp.4.d2">Analyzed production process and inventory data, identified process improvement opportunities, and successfully reduced in-house lead time by 20% and reduced working capital.</li>
+              <li data-i18n="exp.4.d3">Drove shopfloor digital transformation projects, created an impactful shopfloor KPI dashboard, and integrated business specifications for a KPI visualization system.</li>
+              <li data-i18n="exp.4.d4">Optimized and verified the stock buffer design by dynamic simulation modeling.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <h2 class="section-title" data-i18n="skills.title">Skills</h2>
+
+      <div class="skills-group" data-i18n-group="skills.data">
+        <h3 class="skills-category" data-i18n="skills.data.title">Data Processing</h3>
+        <div class="skills-tags">
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Power Query</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <h3 class="skills-category" data-i18n="skills.reporting.title">Reporting & Dashboards</h3>
+        <div class="skills-tags">
+          <span class="skill-tag">Power BI</span>
+          <span class="skill-tag">Tableau</span>
+          <span class="skill-tag">SAP Analytics Cloud</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <h3 class="skills-category" data-i18n="skills.pipelines.title">Data Pipelines</h3>
+        <div class="skills-tags">
+          <span class="skill-tag">Azure Data Factory</span>
+          <span class="skill-tag">Databricks</span>
+          <span class="skill-tag">SSIS</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <h3 class="skills-category" data-i18n="skills.tools.title">Tools</h3>
+        <div class="skills-tags">
+          <span class="skill-tag">Visual Studio</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Jira</span>
+          <span class="skill-tag">Jupyter</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <h3 class="skills-category" data-i18n="skills.languages.title">Languages</h3>
+        <div class="skills-tags">
+          <span class="skill-tag" data-i18n="skills.languages.zh">Chinese (Native)</span>
+          <span class="skill-tag" data-i18n="skills.languages.en">English (Proficient)</span>
+          <span class="skill-tag" data-i18n="skills.languages.de">German (Proficient)</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <h3 class="skills-category" data-i18n="skills.interests.title">Interests</h3>
+        <div class="skills-tags">
+          <span class="skill-tag">🥾 Hiking</span>
+          <span class="skill-tag">✈️ Traveling</span>
+          <span class="skill-tag">💃 Salsa</span>
+          <span class="skill-tag">🤿 Diving</span>
+          <span class="skill-tag">📚 Reading</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="education section" id="education">
+    <div class="container">
+      <h2 class="section-title" data-i18n="education.title">Education</h2>
+      <div class="edu-list">
+        <div class="edu-item">
+          <div class="edu-header">
+            <h3 data-i18n="edu.0.degree">M.Sc. in Management</h3>
+            <span class="edu-date" data-i18n="edu.0.date">09/2021 - 08/2023</span>
+          </div>
+          <p class="edu-major" data-i18n="edu.0.major">Concentration: Data & Business Analytics (Grade 1.8)</p>
+          <p class="edu-note" data-i18n="edu.0.note">Machine Learning Projects: Credit card default user classification; Medicine customer segmentation</p>
+        </div>
+        <div class="edu-item">
+          <div class="edu-header">
+            <h3 data-i18n="edu.1.degree">B.A. in German Studies</h3>
+            <span class="edu-date" data-i18n="edu.1.date">09/2011 - 06/2015</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="section-title" data-i18n="contact.title">Contact</h2>
+      <p class="contact-intro" data-i18n="contact.intro">Interested in working together? Feel free to reach out.</p>
+      <div class="contact-links">
+        <a href="mailto:ya.li-de@outlook.com" class="contact-link">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+          ya.li-de@outlook.com
+        </a>
+        <a href="#" class="contact-link" id="linkedinLink">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.copyright">&copy; 2025 Li Ya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
